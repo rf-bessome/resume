@@ -66,3 +66,9 @@
     <b>&#128196; Скачать резюме (PDF)</b>
   </a>
 </p>
+
+<p align="center">
+  <a href="https://dev1c.tech">
+    <b>&#127760; dev1c.tech</b>
+  </a>
+</p>
